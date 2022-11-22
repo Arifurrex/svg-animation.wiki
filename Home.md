@@ -18,7 +18,14 @@ in figma follow this step for svg
 </svg>
 ```
 
-# কিভাবে path এর length বের করব ?
+# কিভাবে path(letter) এর length বের করব getTotalLength() ?
+1. document.querySelectorAll('#logo path') এর মদ্যমে logo div এর মদ্যে path বা letter গুলোকে select করব  
+2. logo.length এর মানে হল কয়টা letter আছে 
+3. for loop এর মদ্যমে প্রতটেটা letter ক্ আমরা পাব 
+4. letter টার কত বড় বা length টা আমরা getTotalLength() method এর মদ্যমে পাব   
+
+
+
 ```javascript
 <script>
     const logo = document.querySelectorAll('#logo path');
