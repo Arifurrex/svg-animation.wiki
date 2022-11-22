@@ -38,7 +38,7 @@ in figma follow this step for svg
 </script>
 ```
 
-```console
+```javascript console.log
 7
 index.html:29    letter 0 is 668.7830810546875
 index.html:29    letter 1 is 515.2633666992188
