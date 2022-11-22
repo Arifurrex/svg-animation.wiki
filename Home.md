@@ -37,3 +37,14 @@ in figma follow this step for svg
     
 </script>
 ```
+
+```console
+7
+index.html:29    letter 0 is 668.7830810546875
+index.html:29    letter 1 is 515.2633666992188
+index.html:29    letter 2 is 561.4000854492188
+index.html:29    letter 3 is 239.80923461914062
+index.html:29    letter 4 is 239.32803344726562
+index.html:29    letter 5 is 506.4462890625
+index.html:29    letter 6 is 562.0042724609375
+```
