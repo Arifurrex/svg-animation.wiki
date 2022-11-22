@@ -18,6 +18,7 @@ in figma follow this step for svg
 </svg>
 ```
 
+# কিভাবে path এর length বের করব ?
 ```javascript
 <script>
     const logo = document.querySelectorAll('#logo path');
