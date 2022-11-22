@@ -1,0 +1,1 @@
+ had the same issue, but I found that there is an easier fix, and it still looks nice as well. Where you set the stroke pixel size, next to that option you can set the stroke to be from the inside, outside or center, and I found that when you select center, it works perfectly. ;-)
