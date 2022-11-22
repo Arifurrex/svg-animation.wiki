@@ -68,3 +68,40 @@ index.html:29    letter 6 is 562.0042724609375
     animation: anima 2s ease forwards 0.5s; 
 }
 ```
+
+### css এ  nth-child() এর মদ্যমে প্রটেকটা letter কে style করব  stroke-dasharray ও  stroke-dashoffse
+
+stroke-dasharray: The stroke-dasharray attribute is a presentation attribute defining the pattern of dashes and gaps used to paint the outline of the shape;
+
+
+```css
+@keyframes anima {
+    to{
+        stroke-dashoffset: 0px;
+    }
+}
+```
+to{} দেয়ার কারণ হল উল্টো দিক থেকে animation হবে 
+আপনি চাইলে from{} ও দিতে পারবেন । যেভাবে আপনি animation চান 
+
+
+The stroke-dashoffset attribute is a presentation attribute defining an offset on the rendering of the associated dash array.
+
+
+# সবশেষে animation letter গলো fill hobe  
+ 
+```css
+@keyframes fill {
+    from{
+        fill:transparent;
+    }
+    to{
+        fill : white;
+    }
+}
+
+#logo{
+    padding: 2em;
+    animation:fill 0.5s ease forwards 3.5s;
+}
+```
