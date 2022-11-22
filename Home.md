@@ -48,3 +48,23 @@ index.html:29    letter 4 is 239.32803344726562
 index.html:29    letter 5 is 506.4462890625
 index.html:29    letter 6 is 562.0042724609375
 ```
+
+# css
+
+```css
+#logo path:nth-child(1){
+    stroke-dasharray: 668px;
+    stroke-dashoffset: 668px; 
+    animation: anima 2s ease forwards; 
+}
+#logo path:nth-child(2){
+    stroke-dasharray: 515px;
+    stroke-dashoffset: 515px;  
+    animation: anima 2s ease forwards 0.3s; 
+}
+#logo path:nth-child(3){
+    stroke-dasharray: 561px;
+    stroke-dashoffset: 561px; 
+    animation: anima 2s ease forwards 0.5s; 
+}
+```
